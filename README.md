@@ -112,7 +112,7 @@ server:
       project: argocd
       source:
         path: argocd-appprojects
-        repoURL: ahmaddanni/argocd-apps
+        repoURL: https://github.com/ahmaddanni/argocd-apps.git
         targetRevision: HEAD
         directory:
           recurse: true
